@@ -1,0 +1,118 @@
+.Home {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  background-color: white;
+
+  .container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 8vw;
+    width: 83%;
+    border-bottom: solid 1px rgb(213, 213, 213);
+
+    .contai_input {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      position: relative;
+
+      .lupa_logo {
+        position: absolute;
+        top: -3vw;
+        right: 4.5vw;
+        cursor: pointer;
+      }
+
+      input:focus + .menu_popul {
+        display: block;
+        display: flex;
+        flex-direction: column;
+        color: #000;
+        position: absolute;
+        width: 100%;
+        top: 100%;
+        left: -11.1%;
+        z-index: 60;
+
+        h3 {
+          width: 109.6%;
+          display: flex;
+          align-items: center;
+          font-size: 18px;
+          padding: 10px 0;
+          gap: 5px;
+          padding-left: 10vw;
+          border-bottom: solid 1px rgb(213, 213, 213);
+          color: rgb(81, 81, 81);
+          background-color: white;
+        }
+
+        h1 {
+          width: 109.6%;
+          background-color: #f5f5f5;
+          display: flex;
+          align-items: center;
+          font-size: 17px;
+          padding: 10px 0;
+          gap: 5px;
+          padding-left: 10vw;
+          border-top: solid 1px rgb(213, 213, 213);
+          border-bottom: solid 1px rgb(213, 213, 213);
+        }
+
+        .contai_link {
+          display: flex;
+          flex-direction: column;
+          width: 121.8%;
+
+          a {
+            font-size: 13px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #000;
+            padding: 6px 0;
+            letter-spacing: 0.5px;
+            transition: 0.2s;
+            border-bottom: solid 1px rgb(213, 213, 213);
+            padding-left: 10vw;
+            background-color: white;
+
+            &:hover {
+              background-color: #ececec;
+            }
+          }
+        }
+      }
+
+      .menu_popul {
+        display: none;
+      }
+
+      .lupa {
+        position: absolute;
+        left: 1vw;
+        pointer-events: none;
+      }
+
+      input {
+        border: none;
+        font-size: 16px;
+        width: 100%;
+        outline: none;
+        font-style: italic;
+        padding: 15px 45px;
+        caret-color: rgb(185, 185, 185);
+      }
+
+      input::placeholder {
+        color: #bababa;
+      }
+    }
+  }
+}

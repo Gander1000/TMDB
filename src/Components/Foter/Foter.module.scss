@@ -1,0 +1,63 @@
+.Foter{
+    padding: 3vw 9vw;
+    padding-bottom: 5vw;
+    background-color: #032541;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+
+    .left{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: end;
+
+        button{
+            padding: 13px 20px;
+            border-radius: 7px;
+            color: rgba(0, 191, 255, 0.895);
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none deepskyblue;
+            transition: 0.2s;
+
+            &:hover{
+                text-decoration: underline deepskyblue;
+            }
+        }
+    }
+
+    .right{
+        display: flex;
+        gap: 50px;
+        align-items: start;
+
+        .column{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+            h3{
+                font-size: 20px;
+                color: #ffff;
+            }
+
+            div{
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+
+                a{
+                    color: #ffff;
+                    text-decoration: none gray;
+                    transition: 0.2s;
+                    cursor: pointer;
+
+                    &:hover{
+                        text-decoration: underline gray;
+                    }
+                }
+            }
+        }
+    }
+}

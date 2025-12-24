@@ -1,0 +1,60 @@
+.Logo_input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .contai_input_foter {
+    display: flex;
+    flex-direction: column;
+    background-image: url(https://png.pngtree.com/background/20210711/original/pngtree-dark-blue-film-film-abstract-film-screening-picture-image_1168825.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 79.8%;
+    z-index: 50;
+    padding: 3.5vw 10vw;
+    gap: 40px;
+
+    h1 {
+      font-size: 45px;
+      color: white;
+    }
+
+    h3 {
+      font-size: 30px;
+      color: white;
+    }
+
+    .contai_btn_inp {
+      display: flex;
+      align-items: center;
+      position: relative;
+
+      input {
+        padding: 15px 20px;
+        font-size: 17px;
+        width: 100%;
+        border-radius: 30px;
+        margin-top: 10px;
+        outline: none;
+        color: gray;
+      }
+
+      button {
+        padding: 16.2px 30.6px;
+        background: linear-gradient(90deg, rgb(0, 216, 171), rgb(0, 177, 255));
+        border-radius: 30px;
+        color: white;
+        border: none;
+        transition: 0.3s;
+        position: absolute;
+        top: 0.8vw;
+        right: 0.1vw;
+
+        &:hover {
+          color: black;
+        }
+      }
+    }
+  }
+}

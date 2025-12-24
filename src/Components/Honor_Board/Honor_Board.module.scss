@@ -1,0 +1,113 @@
+.Honor_Board {
+  padding: 3vw 9vw;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  .contai_top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    h1 {
+      font-size: 25px;
+      font-weight: 600;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+
+      .gr {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        div {
+          width: 8px;
+          height: 8px;
+          background: linear-gradient(90deg, #00e0ab, #00b1ff);
+          border-radius: 30px;
+        }
+      }
+      .red {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        div {
+          width: 8px;
+          height: 8px;
+          background: linear-gradient(90deg, #ffe49b, #ff8a7f);
+          border-radius: 30px;
+        }
+      }
+    }
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 20px;
+
+    .profil {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      img {
+        width: 70px;
+        height: 70px;
+        border-radius: 40px;
+      }
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        span {
+          font-size: 15px;
+          font-weight: 700;
+          letter-spacing: 1px;
+        }
+
+        .gr {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          font-size: 14px;
+          letter-spacing: 1px;
+          font-weight: 600;
+
+          div {
+            width: 150px;
+            height: 8px;
+            background: linear-gradient(90deg, #00e0ab, #00b1ff);
+            border-radius: 30px;
+          }
+        }
+
+        .red {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          font-size: 14px;
+          letter-spacing: 1px;
+          font-weight: 600;
+
+          div {
+            width: 250px;
+            height: 8px;
+            background: linear-gradient(90deg, #fc6626, #ff8a7f);
+            border-radius: 30px;
+          }
+        }
+      }
+    }
+  }
+}

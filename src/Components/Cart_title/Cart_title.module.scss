@@ -1,0 +1,260 @@
+.Cart_title {
+  display: flex;
+  align-items: center;
+  
+
+  .bloc {
+    display: flex;
+    align-items: start;
+    padding: 3vw 7vw;
+    padding-bottom: 5vw;
+    gap: 40px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    img {
+      border-radius: 10px;
+    }
+
+    .contai_title {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      color: white;
+
+      .top_title {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        h1 {
+          display: flex;
+          align-items: end;
+          gap: 20px;
+
+          h2 {
+            font-size: 35px;
+            color: rgb(217, 217, 217);
+            font-weight: 400;
+          }
+        }
+
+        p {
+          font-size: 15px;
+          display: flex;
+          align-items: center;
+          gap: 6px;
+
+          div {
+            width: 6px;
+            height: 6px;
+            border-radius: 30px;
+            background-color: #ffff;
+            margin: 0 5px;
+          }
+
+          span {
+            transition: 0.1s;
+            &:hover {
+              color: rgb(182, 182, 182);
+              text-decoration: underline 1.5px rgb(105, 105, 105);
+              text-underline-offset: 3px;
+              cursor: pointer;
+            }
+          }
+        }
+      }
+
+      .contai_center {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        .progress {
+          --value: 0%;
+          --color: #21d07a;
+          position: absolute;
+          top: 0px;
+          left: 0px;
+          border: solid 3px #032541;
+          background: none;
+
+          width: 60px;
+          height: 60px;
+          border-radius: 50%;
+          background: conic-gradient(
+            var(--color) 0% var(--value),
+            #204529 var(--value) 100%
+          );
+
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+        }
+
+        .progress::before {
+          content: "";
+          position: absolute;
+          width: 51px;
+          height: 51px;
+          background: #032541;
+          border-radius: 50%;
+        }
+
+        .progress span {
+          position: relative;
+          font-size: 23px;
+          font-weight: 700;
+          color: #fff;
+          display: flex;
+
+          .pr {
+            font-size: 8px;
+            padding-top: 1.5px;
+          }
+        }
+
+        .span {
+          font-size: 15px;
+          padding-right: 15px;
+        }
+
+        img {
+          display: flex;
+          transition: 0.1s;
+
+          &:hover {
+            transform: scale(1.2);
+          }
+        }
+
+        button {
+          display: flex;
+          margin-left: 15px;
+          background-color: #032541;
+          border: none;
+          padding: 10px 15px;
+          border-radius: 30px;
+          font-size: 15px;
+          color: #fff;
+          font-weight: bold;
+          gap: 8px;
+          align-items: center;
+          transition: 0.2s;
+
+          &:hover {
+            transform: scale(1.1);
+          }
+
+          .i {
+            background-color: #fff;
+            border-radius: 30px;
+            width: 11px;
+            height: 11px;
+            color: black;
+            font-size: 10px;
+            text-align: center;
+            transition: 0.2s;
+            position: relative;
+
+            .menu {
+              display: none;
+            }
+
+            &:hover {
+              .menu {
+                display: flex;
+                background-color: #032541;
+                color: #fff;
+                position: absolute;
+                width: 200px;
+                height: 30px;
+                padding: 10px 20px;
+                top: -17px;
+                left: 30px;
+                font-size: 13px;
+                text-align: start;
+                border-radius: 5px;
+                font-weight: 100;
+                padding-right: 30px;
+              }
+            }
+          }
+
+          span {
+            text-decoration: 1.5px deepskyblue underline;
+            text-underline-offset: 3px;
+            font-weight: bold;
+          }
+        }
+      }
+
+      .conyai_button {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+
+        button {
+          background: 0;
+          border: none;
+
+          img {
+            width: 18px;
+            height: 18px;
+            padding: 15px;
+            border-radius: 30px;
+            background-color: #032541;
+          }
+        }
+        a {
+          display: flex;
+          align-items: center;
+          gap: 7px;
+          color: white;
+          text-decoration: none rgba(180, 180, 180, 0.758);
+          margin-left: 20px;
+          transition: 0.3s;
+
+          &:hover {
+            text-decoration: underline rgba(180, 180, 180, 0.758);
+            color: rgb(180, 180, 180);
+            text-underline-offset: 4px;
+          }
+
+          img {
+            width: 18px;
+            height: 18px;
+            padding: 3px;
+          }
+        }
+      }
+
+      h3 {
+        color: rgb(180, 180, 180);
+      }
+
+      .contai_bottom {
+        display: flex;
+        align-items: center;
+
+        div {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+
+          h1 {
+            font-size: 20px;
+            font-weight: 600;
+          }
+
+          span {
+            color: #ffffffdd;
+            line-height: 1.5;
+          }
+        }
+      }
+    }
+  }
+}

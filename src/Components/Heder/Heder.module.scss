@@ -1,0 +1,105 @@
+.Heder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #032541;
+  padding: 11px 9vw;
+
+  .container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    .contai_a_logo {
+      display: flex;
+      gap: 20px;
+
+      a {
+        text-decoration: none;
+        color: #ffffff;
+        padding: 8px 16px;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        position: relative;
+
+        &:hover {
+          .menu {
+            display: block;
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            padding: 5px 0;
+            background-color: #ffffff;
+            border: solid 0.5px rgb(214, 214, 214);
+            border-radius: 10px;
+            left: 0.1vw;
+            top: 2vw;
+            z-index: 100;
+
+            a {
+              color: #000;
+              text-decoration: none;
+              padding: 8px 20px;
+              font-size: 15px;
+              font-weight: 400;
+              cursor: pointer;
+              padding-right: 65px;
+              white-space: nowrap;
+
+              &:hover {
+                background-color: rgb(214, 214, 214);
+              }
+            }
+          }
+        }
+        .menu {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .contai_dop {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    img {
+      padding: 0 20px;
+      padding-left: 10px;
+      cursor: pointer;
+    }
+
+    h4 {
+      text-align: center;
+      border: solid 1px #ffffff;
+      color: #ffffff;
+      padding: 3.5px;
+      font-size: 13px;
+      border-radius: 2.5px;
+      padding-top: 4.5px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: #ffffff;
+        color: #000;
+        transition: 0.3s;
+      }
+    }
+
+    a {
+      text-decoration: none;
+      color: #ffffff;
+      padding: 8px 16px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .White_Dark {
+      display: flex;
+      align-items: center;
+    }
+  }
+}
